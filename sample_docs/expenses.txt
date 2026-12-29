@@ -1,0 +1,11 @@
+Expense claims (sample document)
+
+This is an invented document for a made-up company. It exists only so the demo has something to search.
+
+Travel. Train and bus tickets are refunded in full. Flights must be booked in economy class at least 14 days before travel. A taxi is refunded only when no public transport is available or when travelling after 9 pm.
+
+Meals. While travelling for work, meals are refunded up to 1,200 rupees per day. Alcohol is never refunded. A receipt is needed for every meal above 300 rupees.
+
+Home office. Each employee can claim up to 15,000 rupees once every two years for a desk, a chair or a monitor. Laptops are provided by the company and cannot be claimed.
+
+How to claim. Send the claim form and all receipts to the finance team by the 5th of the following month. Claims are paid with the salary on the last working day of that month. A claim sent after 60 days is rejected.

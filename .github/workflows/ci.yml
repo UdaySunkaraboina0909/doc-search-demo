@@ -1,0 +1,26 @@
+# Runs on every push and pull request.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read        # the workflow only needs to read the code
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      DJANGO_DEBUG: "1"                           # local settings; no secret is needed
+    steps:
+      - uses: actions/checkout@v4                 # get the code
+      - uses: actions/setup-python@v5             # install Python 3.12
+        with:
+          python-version: "3.12"
+          cache: pip                              # reuse downloaded packages between runs
+      - run: pip install -r requirements.txt
+      - run: python manage.py check               # Django's own configuration checks
+      - run: python manage.py makemigrations --check --dry-run   # fail if a model change has no migration
+      - run: python manage.py test                # the test suite; it never calls the AI service
